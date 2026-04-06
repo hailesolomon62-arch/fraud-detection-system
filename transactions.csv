@@ -1,0 +1,9 @@
+﻿txn_id,user_id,amount,time_minute,device_id,is_new_device,otp_failures
+T1,U1,1200,1,D1,1,0
+T2,U2,50,2,D2,0,1
+T3,U1,1300,3,D3,1,2
+T4,U3,20,10,D4,0,0
+T5,U4,2000,11,D5,1,4
+T6,U5,300,12,D6,0,0
+T7,U4,2100,13,D5,0,1
+T8,U6,1500,14,D7,1,5
