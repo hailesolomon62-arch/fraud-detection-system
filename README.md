@@ -16,3 +16,6 @@ This project simulates a fraud detection system used in fintech.
 - High transaction amount
 - OTP failures
 - Rapid transactions
+- shared device detection
+- transaction count per user
+- export results to CSV
